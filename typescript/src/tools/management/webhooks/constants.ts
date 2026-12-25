@@ -32,7 +32,7 @@ export const GET_COMPANY_WEBHOOK_DESCRIPTION = `
     Returns the configuration for the webhook identified in the path.
 
     Args:
-        companyID (string): Unique identifier of the company account.
+        companyId (string): Unique identifier of the company account.
         webhookId (string): Unique identifier of the webhook configuration.
    `;
 
