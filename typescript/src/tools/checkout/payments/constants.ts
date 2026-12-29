@@ -14,7 +14,7 @@ export const CREATE_PAYMENT_SESSION_DESCRIPTION = `Creates a payment session for
 
     Returns:
         str: The raw API response containing the encrypted payment session data. The front end then
-        uses the session data to make any required server-side calls for the payment flow..
+        uses the session data to make any required server-side calls for the payment flow.
              The final payment outcome is delivered asynchronously via an AUTHORISATION webhook.
 
     Notes:
@@ -31,7 +31,7 @@ export const CREATE_PAYMENT_SESSION_DESCRIPTION = `Creates a payment session for
             {
                 "merchantAccount": "your_merchant_account",
                 "value": 2500,
-                "currency": "EUR"
+                "currency": "EUR",
                 "reference": "YOUR_UNIQUE_PAYMENT_REFERENCE",
                 "returnUrl": "https://your-company.example.com/checkout?shopperOrder=12xy",
             }
@@ -51,5 +51,5 @@ export const GET_PAYMENT_METHODS_DESCRIPTION = `
     Retrieves the list of available payment methods for the transaction based on the Merchant Account.
     
     Args:
-        merchantAccount (str): A unique identifier of the session.
+        merchantAccount (str): The merchant account identifier.
 `;
