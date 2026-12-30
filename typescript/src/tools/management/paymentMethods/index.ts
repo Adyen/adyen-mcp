@@ -27,8 +27,8 @@ const listAllPaymentMethods = async (
   try {
     return await managementAPI.PaymentMethodsMerchantLevelApi.getAllPaymentMethods(
       merchantId,
-      businessLineId,
       storeId,
+      businessLineId,
       pageSize,
       pageNumber,
     );
